@@ -1,5 +1,7 @@
 # 小球桌面寵物
 
+**[⬇ 下載最新版（Xenopet.zip）](https://github.com/JoMeGaMe/xenoPet/releases/latest/download/Xenopet.zip)**
+
 ## 測試版
 
 感謝您遊玩小球桌面寵物！這是測試版，可能還有小問題。
