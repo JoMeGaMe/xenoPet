@@ -4,6 +4,8 @@
 
 **[⬇ 下載最新版（Xenopet.zip）](https://github.com/JoMeGaMe/xenoPet/releases/latest/download/Xenopet.zip)**
 
+![更新建議方式](https://images.plurk.com/761VYzOKinThwRfPjfa9JZ.png "更新建議方式")
+
 ## 這是什麼
 
 《異種幼體養成模擬器》的小球們跑到你的桌面上了。
